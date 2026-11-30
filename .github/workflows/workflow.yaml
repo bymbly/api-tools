@@ -15,19 +15,19 @@ concurrency:
 jobs:
   prettier-format-check:
     name: Format Check
-    uses: bymbly/gha-workflows/.github/workflows/prettier-format-check.yaml@7349b5398ad2b39b295a2ab7d88f353138bd4602 # main
+    uses: bymbly/gha-workflows/.github/workflows/prettier-format-check.yaml@c0e1737bff7d35870f7b57ce0a4dd85de3e9dcec # main
 
   markdown-lint-check:
     name: Lint Check
-    uses: bymbly/gha-workflows/.github/workflows/markdown-lint-check.yaml@7349b5398ad2b39b295a2ab7d88f353138bd4602 # main
+    uses: bymbly/gha-workflows/.github/workflows/markdown-lint-check.yaml@c0e1737bff7d35870f7b57ce0a4dd85de3e9dcec # main
 
   eslint-lint-check:
     name: ESLint Check
-    uses: bymbly/gha-workflows/.github/workflows/eslint-lint-check.yaml@7349b5398ad2b39b295a2ab7d88f353138bd4602 # main
+    uses: bymbly/gha-workflows/.github/workflows/eslint-lint-check.yaml@c0e1737bff7d35870f7b57ce0a4dd85de3e9dcec # main
 
   npm-test:
     name: npm Test
-    uses: bymbly/gha-workflows/.github/workflows/npm-test.yaml@7349b5398ad2b39b295a2ab7d88f353138bd4602 # main
+    uses: bymbly/gha-workflows/.github/workflows/npm-test.yaml@c0e1737bff7d35870f7b57ce0a4dd85de3e9dcec # main
 
   publish-npm-package:
     name: Publish NPM Package
@@ -40,6 +40,6 @@ jobs:
       issues: write
       pull-requests: write
       id-token: write # required for OIDC publishing
-    uses: bymbly/gha-workflows/.github/workflows/npm-semantic-release.yaml@7349b5398ad2b39b295a2ab7d88f353138bd4602 # main
+    uses: bymbly/gha-workflows/.github/workflows/npm-semantic-release.yaml@c0e1737bff7d35870f7b57ce0a4dd85de3e9dcec # main
     with:
       registry-url: "https://registry.npmjs.org/"
